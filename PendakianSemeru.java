@@ -108,12 +108,13 @@ public class arrayku {
         if (baris == 0 && kolom == 0) {
             System.out.println("Selamat pendakian anda berhasil mencapai Puncak Mahameru");
             System.out.println("Sisa energi : " + energi);
-        } else {
+        } 
+        
+        else {
             System.out.println("Pendakian belum sampai puncak");
             System.out.println("Posisi akhir : (" + baris + "," + kolom + ")");
             System.out.println("Sisa energi : " + energi);
         }
-
     }
 }
 
