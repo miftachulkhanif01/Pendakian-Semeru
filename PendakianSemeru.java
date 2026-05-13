@@ -25,7 +25,7 @@ public class arrayku {
         
         int energi = 20;
 
-        System.out.println("===SIMULASI PENDAKIAN SEMERU");
+        System.out.println("===SIMULASI PENDAKIAN SEMERU===");
         System.out.println("Instruksi:");
         System.out.println("L = kiri");
         System.out.println("R = kanan");
